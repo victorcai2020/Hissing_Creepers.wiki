@@ -18,14 +18,25 @@ This structure repeats itself until one of them explodes.
 More advanced instructions:
 
 Press one of these links to skip to a card's advanced description:
+
 Animal:
+
 Wood:
+
 Stone:
+
+
 Iron:
+
 Diamond:
+
 Villager:
+
 Bad Omen:
+
 Go Caving:
+
 Go to the Nether:
+
 Go to the End:
 
