@@ -19,12 +19,11 @@ More advanced instructions:
 
 Press one of these links to skip to a card's advanced description:
 
-Animal:
+Animal: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Animal>
 
 Wood:
 
 Stone:
-
 
 Iron:
 
