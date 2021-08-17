@@ -1,4 +1,4 @@
-Newsfeed: <https://github.com/victorcai2020/Hissing_Creepers/wiki/News>
+Instructions: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Instructions>
 
 August 16 2021:
 
