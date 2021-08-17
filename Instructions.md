@@ -21,7 +21,7 @@ Press one of these links to skip to a card's advanced description:
 
 Animal: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Animal>
 
-Swords: < >
+Swords: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Swords>
 
 Wood: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Wood>
 
