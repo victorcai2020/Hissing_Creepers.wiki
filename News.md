@@ -1,3 +1,5 @@
+Newsfeed: <https://github.com/victorcai2020/Hissing_Creepers/wiki/News>
+
 August 16 2021:
 
 The first release of Hissing Creepers will come soon!
