@@ -11,6 +11,9 @@ Player 1 draws or plays a card.
  - If he plays a card, and it isn't a villager card, he loses it and gains its affect.
  - That effect is listed in the Recipe book
  - If it is a villager card, he gains the effect and he dosen't lose it.
+
+Newsfeed: <https://github.com/victorcai2020/Hissing_Creepers/wiki/News>
+
 Player 2 does the same thing.
 
 This structure repeats itself until one of them explodes.
