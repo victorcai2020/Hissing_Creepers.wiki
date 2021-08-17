@@ -25,7 +25,7 @@ Swords: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Swords>
 
 Wood: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Wood>
 
-Stone:
+Stone: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Stone>
 
 Iron:
 
