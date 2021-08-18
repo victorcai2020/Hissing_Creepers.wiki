@@ -1,0 +1,1 @@
+The legendary Diamond card, when played, will craft you the mythical enchanted Diamond Sword. One swipe from this sword can defeat a Hissing Creeper. Play this card in a Hissing Creeper encounter to "defuse" it.
