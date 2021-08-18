@@ -14,7 +14,7 @@ Instructions:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Instruction
 
 -Iron:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Iron>
 
--Diamond:<>
+-Diamond:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Diamonds>
 
 -Villager:<>
 
