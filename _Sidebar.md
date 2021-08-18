@@ -1,27 +1,27 @@
-Home:
+Home:<https://github.com/victorcai2020/Hissing_Creepers/wiki>
 
-Newsfeed:
+Newsfeed:<https://github.com/victorcai2020/Hissing_Creepers/wiki/News>
 
-Instructions:
+Instructions:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Instructions>
 
--Animal:
+-Animal:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Animal>
 
--Wood:
+-Swords:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Swords>
 
--Stone:
+-Wood:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Wood>
 
--Iron:
+-Stone:<https://github.com/victorcai2020/Hissing_Creepers/wiki/Stone>
 
--Diamond:
+-Iron:<>
 
--Villager:
+-Diamond:<>
 
--Bad Omen:
+-Villager:<>
 
--Go caving:
+-Bad Omen:<>
 
--Go to the Nether:
+-Go caving:<>
 
--Go to the End:
+-Go to the Nether:<>
 
--Swords:
+-Go to the End:<>
