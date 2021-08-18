@@ -4,6 +4,24 @@ Newsfeed:
 
 Instructions:
 
--Animal
+-Animal:
 
--Wood
+-Wood:
+
+-Stone:
+
+-Iron:
+
+-Diamond:
+
+-Villager:
+
+-Bad Omen:
+
+-Go caving:
+
+-Go to the Nether:
+
+-Go to the End:
+
+-Swords:
