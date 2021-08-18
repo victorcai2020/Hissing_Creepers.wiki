@@ -1,0 +1,1 @@
+One Iron card, when played, will craft you an Iron sword. When you encounter a Hissing Creeper, play two Iron swords to "defuse" it.
