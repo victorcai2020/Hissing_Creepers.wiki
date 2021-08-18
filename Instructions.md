@@ -32,15 +32,15 @@ Stone: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Stone>
 
 Iron: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Iron>
 
-Diamond:
+Diamond: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Diamonds>
 
-Villager:
+Villager: <>
 
-Bad Omen:
+Bad Omen: <>
 
-Go Caving:
+Go Caving: <>
 
-Go to the Nether:
+Go to the Nether: <>
 
-Go to the End:
+Go to the End: <>
 
