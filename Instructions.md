@@ -36,7 +36,7 @@ Diamond: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Diamonds>
 
 Villager: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Villager>
 
-Bad Omen: <>
+Bad Omen: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Bad-Omen>
 
 Go Caving: <>
 
