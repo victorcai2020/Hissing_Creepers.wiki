@@ -2,6 +2,8 @@ Welcome to the Hissing Creepers wiki!
 
 [Page still in progress]
 
+==============================================THESE=ARE=THE=INSTRUCTIONS=FOR=THE=DEMO=======================================================
+
 Here is a quick model of the Hissing Creepers turn model
 
 Player 1 draws or plays a card.
