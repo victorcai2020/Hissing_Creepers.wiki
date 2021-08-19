@@ -1,0 +1,1 @@
+A Villager card, when played, will allow you to make two draws on one turn. You will never lose this card.
