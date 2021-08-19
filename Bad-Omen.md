@@ -1,1 +1,1 @@
-Whoops. When you play this card, all your villagers will be sacrificed, but you gain 3 cards.
+Whoops. When you play this card, all your villagers will be sacrificed, but you gain 3 cards. The risk is here. You lose all your villager cards in return for 3 cards. There is the possibility to draw bad cards, ones that are useless, or to draw a Hissing Creeper. Play this when the game is at your advantage. Tip: you can peek at your opponent's cards.
