@@ -34,7 +34,7 @@ Iron: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Iron>
 
 Diamond: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Diamonds>
 
-Villager: <>
+Villager: <https://github.com/victorcai2020/Hissing_Creepers/wiki/Villager>
 
 Bad Omen: <>
 
