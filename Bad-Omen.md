@@ -1,0 +1,1 @@
+Whoops. When you play this card, all your villagers will be sacrificed, but you gain 3 cards.
